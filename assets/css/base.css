@@ -1,0 +1,80 @@
+/* Using a modern reset */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    font-size: var(--body-font-size);
+    line-height: var(--body-line-height);
+    color: var(--white);
+    background-color: var(--near-black);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    font-weight: bold;
+    letter-spacing: 1.1px;
+}
+
+h1 {
+    font-size: 4rem;
+}
+
+h2 {
+    font-size: 2.5rem;
+    margin-bottom: var(--space-4);
+}
+
+p {
+    margin-bottom: var(--space-2);
+}
+
+a {
+    color: var(--red);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Accessibility: Focus outline */
+:focus-visible {
+    outline: 3px solid var(--red);
+    outline-offset: 2px;
+    border-radius: 2px;
+}
+
+section {
+    padding: var(--space-6) var(--space-4);
+    text-align: center;
+    position: relative;
+    border-bottom: 1px solid #333; /* Adding a subtle border for separation */
+}
+
+main > section:not(:last-of-type)::after {
+    content: '';
+    position: absolute;
+    bottom: -1px; /* Position on top of the border */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 2px;
+    background-color: var(--red);
+    box-shadow: 0 0 10px var(--red); /* Add a glow effect */
+}
+
+/* Remove border for the last section */
+main > section:last-of-type {
+    border-bottom: none;
+}
+

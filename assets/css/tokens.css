@@ -1,0 +1,32 @@
+:root {
+    /* Colors */
+    --black: #000000;
+    --near-black: #111111; /* Primary Background */
+    --red: #E10600;
+    --red-dark: #B00020;
+    --white: #FFFFFF; /* Primary Text */
+    --gray-100: #F7F7F7; /* Will be used for light text */
+    --gray-700: #444444; /* Will be used for section backgrounds */
+    --gray-800: #222222; /* Slightly lighter than background */
+
+    /* Typography */
+    --font-display: 'Bebas Neue', sans-serif;
+    --font-body: 'Inter', 'Pretendard', sans-serif;
+    --body-font-size: 18px;
+    --body-line-height: 1.6;
+
+    /* Spacing */
+    --space-1: 8px;
+    --space-2: 16px;
+    --space-3: 24px;
+    --space-4: 32px;
+    --space-5: 40px;
+    --space-6: 48px;
+
+    /* Radius */
+    --radius-medium: 12px;
+    --radius-large: 16px;
+
+    /* Shadow */
+    --shadow-soft: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
